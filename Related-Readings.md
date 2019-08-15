@@ -15,6 +15,7 @@ Welcome to the Collaborative-filtering-recommender-systems wiki!
 
 [Leskovec, J., Rajaraman, A. & Ullman, J. (2017). Recommender systems: Collaborative filtering. In *Mining of Massive Data Sets*. Coursera: Stanford, CA](https://www.youtube.com/watch?v=h9gpufJFF-0)
 
-Brinton, C. & Chiang, M. (2013). Cosine similarity. In *Networks Illustrated: Principals without Calculus*  
+[Brinton, C. & Chiang, M. (2013). Cosine similarity. In *Networks Illustrated: Principals without Calculus*]
+
 [Part A](https://www.youtube.com/watch?v=C-JauEnlSlM)  
-[Part B](https://www.youtube.com/watch?v=-gz1qdsM0tk) 
+[Part B](https://www.youtube.com/watch?v=-gz1qdsM0tk)  
